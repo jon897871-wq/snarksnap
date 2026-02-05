@@ -1,0 +1,7 @@
+{
+  "name": "SnarkSnap",
+  "description": "A brutalist, minimalist camera app that judges your surroundings with Swiss design snark.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
